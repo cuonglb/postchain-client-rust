@@ -19,7 +19,7 @@ serde_json = { version = "1.0.150" }
 reqwest = { version = "0.13.3", features = ["json"] } 
 url = "2.5.8"
 tokio = { version = "1.50.0", features = ["full"] }
-asn1 = {version = "0.24.1", features = ["std"] }
+asn1 = {version = "0.25.1", features = ["std"] }
 secp256k1 = { version = "0.33.1", features = ["rand", "serde"] }
 hex = "0.4.3"
 num-bigint = "0.5.1"
